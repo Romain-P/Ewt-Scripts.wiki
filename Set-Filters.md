@@ -19,8 +19,8 @@ KeepEyeOn({party1, party2}, {Auras.HOJ}, {filter_party_health, custom_filter}, t
 )
 ```
 
-Just put nil if no filter wanted.
-Some configurations don't have filters by default.
+Just put nil if no filter wanted.  
+Some configurations don't have filters by default.  
 You can add filters to any configuration e.g below
 
 ```lua
@@ -36,4 +36,35 @@ SWD_INSTANT_CONTROL = {
 		PaladinSpells.REPENTENCE
 	}
 }
+```
+
+## Wrap a custom function with filters
+
+Indeed, you can wrap yourself a function with some filters.
+
+```lua
+-- Wrap a function with some filters
+-- Returns a new function that will call or not the callback depending if all the filters returned true
+function CreateFilterWrapper(callback, filters);
+
+-- This filter authorizes the wrapper to call your callback only if you health is upper 10k HP
+local custom_filter = function()
+	if UnitHealth(player) > 10000 then
+		return true
+	else
+		return false
+end
+
+-- Create the wrapper
+local wrappedFunction = CreateFilterWrapper(
+	function()
+		print("I am called.")
+	end,
+	
+	{custom_filter}
+)
+
+-- Use it in macro
+-- This macro is going to write on your chat "I am called" only if you have your HP > 10k
+/script wrappedFunction()
 ```
