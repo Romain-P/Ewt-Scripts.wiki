@@ -18,3 +18,22 @@ KeepEyeOnWorld({Auras.DIVINE_SHIELD}, nil, true, -- true to enable the feature
 	 end
 )
 ```
+
+## Want to watch on more specifics players?
+
+You can monitor only your party for example. This can be done with the following function.  
+
+* Callback prototype: `callback(auraId, unit)`
+
+```lua
+function KeepEyeOn(units, auraArray, filters, enabled, to_apply);
+
+-- Naive Example
+-- This function holds a simple callback in a shared table
+-- The callback is gonna dispel party1 and party when they are under HOJ
+KeepEyeOn({party1, party2}, {Auras.HOJ}, nil, true, -- true to enable the feature
+	function(auraId, unit)
+		CastSpellByID(PaladinSpells.CLEANSE, unit)
+	end
+)
+```
