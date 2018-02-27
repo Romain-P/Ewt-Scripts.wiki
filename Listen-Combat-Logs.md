@@ -2,7 +2,7 @@
 
 It can be simply calling the function below. Specifiate a spell array you want to listen and the function put as callback gonna be called each time one of these spells are casted in the world map
 
-* Callback prototype: `callback(event, type, srcName, targetGuid, targetName, spellId, object, pos)`
+* Callback prototype: `function(event, type, srcName, targetGuid, targetName, spellId, object, pos);`
 
 ```lua
 function ListenSpellsAndThen(spellArray, filters, enabled, callback);
