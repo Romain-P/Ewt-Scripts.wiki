@@ -23,7 +23,7 @@ RegisterSimpleCallback(true, nil,
 
 That's too possible. All maps objects can be iterated and used into a callback you can define!
 
-* Callback prototype: `object, name, x, y, z`
+* Callback prototype: `function(object, name, x, y, z);`
 
 ```lua
 -- Take a callback(object, name, position) that gonna be called for each map object.
