@@ -2,7 +2,7 @@
 
 That's possible! You can even chose to do an action at a given percentage of the cast bar for a given array of spell ids!  
 
-* Callback prototype: `callback(object, name, x, y, z)`
+* Callback prototype: `function(object, name, x, y, z);`
 
 ```lua
 function PerformCallbackOnCasts(spellArray, percent, filters, enabled, callback);
