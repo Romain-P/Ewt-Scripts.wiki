@@ -9,8 +9,12 @@ Simply use the function below
 function RegisterSimpleCallback(enabled, filters, callback);
 
 RegisterSimpleCallback(true, nil,
-	function()
-		RunMacroText("/party this is a flood ;)")
-	end
+    function()
+        --your script here
+
+        RunMacroText("/party this is a flood ;)")
+
+        --script end
+    end
 )
 ```
