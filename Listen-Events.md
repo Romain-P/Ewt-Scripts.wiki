@@ -2,7 +2,7 @@
 
 Simply use the following function. You can listen multiples events and apply a function as callback when they are fired.  
 
-* Callback prototype: `function(self, event, arg1, type, srcGuid, srcName, arg2, targetGuid, targetName, arg3, spellId, object, x, y, z)`
+* Callback prototype: `function(self, event, arg1, type, srcGuid, srcName, arg2, targetGuid, targetName, arg3, spellId, object, x, y, z);`
 
 ```lua
 -- Register an event list and associate a script(
