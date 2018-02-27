@@ -1,6 +1,6 @@
 ## Want to listen combat logs?
 
-It can be simply calling the function below. Specifiate a spell array you want to listen and the function put as callback gonna be called each time one of these spells are casted in the world map
+It can be simply done calling the function below. Specifiate a spell array you want to listen and the function put as callback gonna be called each time one of these spells are casted in the world map
 
 * Callback prototype: `function(event, type, srcName, targetGuid, targetName, spellId, object, pos);`
 
