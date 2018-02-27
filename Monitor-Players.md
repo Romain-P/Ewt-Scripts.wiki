@@ -1,6 +1,6 @@
 ## Want to monitor players and perform a custom script?
 
-That's too possible, but use this function only if the other function in the shared-api is too restrictive for the feature you want to implement.  
+That's too possible, but use this function only if the other functions in the shared-api are too restrictives for the feature you want to implement.  
 
 * Callback prototype: `function(object, name, x, y, z);`
 
