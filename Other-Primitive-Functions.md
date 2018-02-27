@@ -35,6 +35,7 @@ function IterateObjects(enabled, callback)
 IterateObjects(true,
 	function(object, name, x, y, z)
 		print("found the following object on the map: "..name.." with position: " ..x.. " " ..y.. " " ..z)
+		return false -- always return false if you dont want to break the iteration
 	end
 )
 ```
